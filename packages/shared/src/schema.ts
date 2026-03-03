@@ -21,3 +21,14 @@ export const orgSchema = z.object({
   id: z.string(),
   name: z.string()
 });
+
+export const profileSchema = z.object({
+  userId: z.string(),
+  orgId: z.string(),
+  twitterUrl: z.string().url().nullable(),
+  updatedAt: z.string()
+});
+
+export const updateProfileSchema = z.object({
+  twitterUrl: z.string().url().nullable()
+});

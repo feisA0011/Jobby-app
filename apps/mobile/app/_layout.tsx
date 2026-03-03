@@ -34,6 +34,7 @@ const AuthedStack = () => {
           <Stack.Screen name="orgs" options={{ title: "Your Org" }} />
           <Stack.Screen name="feed" options={{ title: "Matches" }} />
           <Stack.Screen name="apply-list" options={{ title: "Apply List" }} />
+          <Stack.Screen name="profile" options={{ title: "Profile" }} />
           <Stack.Screen name="playground" options={{ title: "UI Playground" }} />
         </>
       ) : (

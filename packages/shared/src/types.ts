@@ -14,3 +14,10 @@ export type ApplyListItem = {
   orgId: string;
   createdAt: string;
 };
+
+export type Profile = {
+  userId: string;
+  orgId: string;
+  twitterUrl: string | null;
+  updatedAt: string;
+};

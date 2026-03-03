@@ -33,6 +33,7 @@ export default function HomeScreen() {
       {isSignedIn && (
         <View style={styles.secondaryRow}>
           <PrimaryButton label="Apply list" onPress={() => navigate("/apply-list")} />
+          <PrimaryButton label="Profile" onPress={() => navigate("/profile")} />
           <PrimaryButton label="UI Playground" onPress={() => navigate("/playground")} />
         </View>
       )}
