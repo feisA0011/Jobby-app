@@ -1,14 +1,27 @@
 {
-  "name": "jobby-app",
+  "name": "ai-job-command-center",
   "private": true,
-  "workspaces": ["apps/*", "packages/*"],
   "scripts": {
-    "dev:mobile": "npm --workspace apps/mobile run dev",
-    "dev:api": "npm --workspace apps/api run dev",
-    "lint": "npm --workspace packages/ui run lint",
-    "typecheck": "npm --workspace packages/shared run typecheck"
+    "dev:web": "pnpm --filter @ajcc/web dev",
+    "dev:desktop": "pnpm --filter @ajcc/desktop dev",
+    "build": "pnpm --filter './packages/**' build && pnpm --filter './apps/**' build",
+    "test": "pnpm --filter '@ajcc/core' test",
+    "typecheck": "pnpm -r typecheck",
+    "lint": "pnpm -r lint"
   },
   "devDependencies": {
-    "typescript": "^5.4.0"
+    "typescript": "^5.5.0"
+  },
+  "engines": {
+    "node": ">=20",
+    "pnpm": ">=9"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "better-sqlite3",
+      "esbuild",
+      "sharp",
+      "unrs-resolver"
+    ]
   }
 }
